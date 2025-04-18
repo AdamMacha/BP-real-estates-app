@@ -1,0 +1,15 @@
+#Python
+__pycache__/
+*.pyc
+
+#Jupyter notebook
+*.ipynb_checkpoints
+
+#Výstupy (dešifrované texty, klíče, exporty)
+/export/*
+/report/*
+*.html
+
+#Systémové soubory (macOS/Windows)
+.DS_Store
+Thumbs.db
