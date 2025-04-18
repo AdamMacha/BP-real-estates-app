@@ -7,7 +7,7 @@ __pycache__/
 
 #Výstupy (dešifrované texty, klíče, exporty)
 /export/*
-/report/*
+!/export/.gitkeep
 *.html
 
 #Systémové soubory (macOS/Windows)
