@@ -1,6 +1,13 @@
 #Python
 __pycache__/
+.venv/
 *.pyc
+
+
+# Code Quality Tools
+.mypy_cache/
+.pytest_cache/
+.coverage
 
 #Jupyter notebook
 *.ipynb_checkpoints

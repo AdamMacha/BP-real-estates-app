@@ -1,1 +1,1 @@
-#Výpočet věrohodnosti bigramové matice
+# Výpočet věrohodnosti bigramové matice
