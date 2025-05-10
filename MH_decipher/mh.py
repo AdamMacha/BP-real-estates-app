@@ -1,7 +1,7 @@
 import random
-import math
-import numpy as np
 from typing import Optional, Tuple
+
+import numpy as np
 
 
 def get_bigrams(text: str) -> list[str]:

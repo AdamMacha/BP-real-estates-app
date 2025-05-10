@@ -2,16 +2,16 @@
 
 # pylint: disable=C0103
 from .encryption import substitute_encrypt, substitute_decrypt
-
-from .bigrams import get_bigrams, transition_matrix
-from .plausibility import plausibility
 from .mh import prolom_substitute
+
+# from .bigrams import get_bigrams, transition_matrix
+# from .plausibility import plausibility
 
 __all__ = [
     "substitute_encrypt",
     "substitute_decrypt",
-    "get_bigrams",
-    "transition_matrix",
+    # "get_bigrams",
+    # "transition_matrix",
     "plausibility",
     "prolom_substitute",
 ]
